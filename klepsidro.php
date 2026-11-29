@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       Klepsidro - Countdown Timer for WooCommerce
- * Plugin URI:        https://plogins.com/plogins-ticker/
+ * Plugin URI:        https://plogins.com/klepsidro/
  * Description:        Show a live sale countdown timer on WooCommerce product pages to create urgency and turn browsers into buyers.
- * Version:           1.1.3
+ * Version:           1.1.10
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
@@ -14,7 +14,7 @@
  * Text Domain:       klepsidro
  * Domain Path:       /languages
  * WC requires at least: 8.0
- * WC tested up to: 11.0
+ * WC tested up to: 11.2
  *
  * @package Ticker
  */
@@ -25,7 +25,7 @@ namespace Ticker;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION     = '1.1.3';
+const VERSION     = '1.1.10';
 const PLUGIN_FILE = __FILE__;
 const PLUGIN_DIR  = __DIR__;
 

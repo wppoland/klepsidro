@@ -4,7 +4,7 @@ Tags: woocommerce, countdown, sale, urgency, timer
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.1.3
+Stable tag: 1.1.10
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -30,7 +30,37 @@ The countdown is built around the WooCommerce sale you already run, so there is 
 * No custom database tables. Settings sit in `wp_options` and are deleted when you remove the plugin.
 * Declares HPOS and Cart/Checkout Blocks compatibility.
 
-Source code and issue tracker live on GitHub: [github.com/wppoland/plogins-ticker](https://github.com/wppoland/plogins-ticker)
+Source code and issue tracker live on GitHub: [github.com/wppoland/klepsidro](https://github.com/wppoland/klepsidro)
+
+= Works with other Plogins plugins =
+
+* [Rezervo - Pre-Orders for WooCommerce](https://plogins.com/rezervo/) - on a pre-order with a future release date, the countdown runs to the release day and reads "Releases in" instead of "Sale ends in" (Rezervo 1.1.5 or later).
+
+== Klepsidro Pro ==
+
+Klepsidro Pro is a separate paid plugin that extends Klepsidro.
+
+Included in Klepsidro:
+
+* Sale countdown
+* Global campaign
+* Server-resolved end time
+* Placement choice
+* Three formats
+
+Klepsidro Pro adds:
+
+* Per-product campaign end date
+* Scheduled campaign windows
+* Recurring countdown campaigns
+* Product targeting
+* Countdown analytics
+
+The free edition is not a trial and its features stay available without a time limit.
+
+* **Klepsidro Pro** - [plogins.com/klepsidro-pro/](https://plogins.com/klepsidro-pro/)
+* **Compare editions and pricing** - [plogins.com/klepsidro-pro/pricing/](https://plogins.com/klepsidro-pro/pricing/)
+* **PRO documentation** - [plogins.com/klepsidro-pro/docs/](https://plogins.com/klepsidro-pro/docs/)
 
 == Installation ==
 
@@ -44,10 +74,10 @@ Source code and issue tracker live on GitHub: [github.com/wppoland/plogins-ticke
 
 = Documentation and links =
 
-* **Documentation**: [plogins.com/plogins-ticker/docs/](https://plogins.com/plogins-ticker/docs/)
-* **Plugin page**: [plogins.com/plogins-ticker/](https://plogins.com/plogins-ticker/)
-* **Source code**: [github.com/wppoland/plogins-ticker](https://github.com/wppoland/plogins-ticker)
-* **Bug reports and feature requests**: [github.com/wppoland/plogins-ticker/issues](https://github.com/wppoland/plogins-ticker/issues)
+* **Documentation**: [plogins.com/klepsidro/docs/](https://plogins.com/klepsidro/docs/)
+* **Plugin page**: [plogins.com/klepsidro/](https://plogins.com/klepsidro/)
+* **Source code**: [github.com/wppoland/klepsidro](https://github.com/wppoland/klepsidro)
+* **Bug reports and feature requests**: [github.com/wppoland/klepsidro/issues](https://github.com/wppoland/klepsidro/issues)
 
 
 = Does Klepsidro need WooCommerce? =
@@ -69,14 +99,19 @@ The clock is hidden and replaced by a short "sale ended" line. You can set your 
 Its two options are removed, on every site of a multisite network, and no tables are left behind, since Klepsidro never creates any.
 
 
+= Does it work with Rezervo? =
+
+Yes, with no setting. On a Rezervo pre-order whose release date is still ahead, the countdown runs to 00:00 (store timezone) on the release day, even when the product is not on sale, and reads "Releases in". When the release date is today or past, or missing, Klepsidro uses its own countdown source as before.
+
 = Does this plugin work on WordPress Multisite? =
 
 Yes. This plugin is compatible with WordPress Multisite. Network activate it or activate it on individual sites; each site keeps its own settings and data.
 
 == Screenshots ==
 
-1. The sale countdown timer on a product page.
-2. The settings page: countdown source, format, and placement.
+1. Sale countdown on a product page.
+2. Settings under WooCommerce > Klepsidro: countdown source, wording and placement.
+3. The countdown on a phone.
 
 == External Services ==
 
@@ -87,6 +122,27 @@ Klepsidro does not connect to any external services. It resolves the countdown e
 Klepsidro is fully translatable and ships the `klepsidro.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.1.10 =
+* Removed an unused field from the PRO notice config that still carried old release wording.
+
+= 1.1.9 =
+* PRO notice on the settings screen: plainer wording and plain quotes in the feature cards.
+
+= 1.1.8 =
+* Plugins list shows a shortcut to the settings screen.
+
+= 1.1.7 =
+* Changed: uninstall no longer loads a core admin file itself; WordPress has already loaded it on that path.
+
+= 1.1.6 =
+* Fixed: deleting the plugin no longer removes settings that an installed add-on keeps in the same option; the plugin deleted last removes them.
+
+= 1.1.5 =
+* Added: the text before the digits, the screen-reader phrase and the countdown's accessible name can be replaced through the `ticker/template/args` filter (`lead`, `announce`, `label`). Without them the timer reads "Sale ends in" as before. Rezervo uses this to count down to a pre-order release date.
+
+= 1.1.4 =
+* Links point at the new plogins.com address and the renamed GitHub repository.
 
 = 1.1.3 =
 * Fixed: the time format setting had no visible effect. The countdown's own layout styles kept the days and seconds boxes on screen, so the hours/minutes/seconds and compact formats still showed them.

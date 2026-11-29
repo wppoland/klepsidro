@@ -15,10 +15,6 @@ return [
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Per-product campaign dates, scheduled windows, recurring campaigns, product targeting and analytics are available today.',
-        'pl' => 'Per-produktowa data kampanii, zaplanowane okna, cykliczne kampanie, targetowanie i analityka są już dostępne.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Per-product campaign end date', 'desc' => 'A Klepsidro campaign end field on each product, countdown to a chosen date without native WooCommerce sale dates.'],

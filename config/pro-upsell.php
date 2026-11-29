@@ -22,27 +22,27 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Per-product campaign end date', 'desc' => 'A Klepsidro campaign end field on each product, countdown to a chosen date without native WooCommerce sale dates.'],
-            'pl' => ['title' => 'Data końca kampanii per produkt', 'desc' => 'Pole „Klepsidro campaign end” na karcie produktu, odliczanie do wybranej daty bez natywnych dat wyprzedaży WooCommerce.'],
+            'pl' => ['title' => 'Data końca kampanii dla produktu', 'desc' => 'Pole "Klepsidro campaign end" w edycji produktu, odliczanie do wybranej daty bez natywnych dat promocji WooCommerce.'],
         ],
         [
             'en' => ['title' => 'Scheduled campaign windows', 'desc' => 'Hide the countdown before a global or per-product campaign start time.'],
-            'pl' => ['title' => 'Zaplanowane okna kampanii', 'desc' => 'Ukryj licznik przed startem kampanii globalnie lub per produkt.'],
+            'pl' => ['title' => 'Zaplanowane okna kampanii', 'desc' => 'Ukryj licznik przed startem kampanii, globalnie lub osobno dla produktu.'],
         ],
         [
             'en' => ['title' => 'Recurring countdown campaigns', 'desc' => 'Weekly or monthly flash-sale windows that reset automatically and hide the timer between cycles.'],
-            'pl' => ['title' => 'Cykliczne kampanie odliczania', 'desc' => 'Tygodniowe lub miesięczne okna wyprzedaży, które resetują się automatycznie i ukrywają timer między cyklami.'],
+            'pl' => ['title' => 'Cykliczne kampanie odliczania', 'desc' => 'Tygodniowe lub miesięczne okna wyprzedaży, które resetują się automatycznie i ukrywają licznik między cyklami.'],
         ],
         [
             'en' => ['title' => 'Product targeting', 'desc' => 'Show or hide the countdown on selected products, categories or tags on WooCommerce > Klepsidro.'],
-            'pl' => ['title' => 'Targetowanie produktów', 'desc' => 'Pokaż lub ukryj odliczanie na wybranych produktach, kategoriach lub tagach na WooCommerce > Klepsidro.'],
+            'pl' => ['title' => 'Wybór produktów', 'desc' => 'Pokaż lub ukryj odliczanie na wybranych produktach, kategoriach lub znacznikach w WooCommerce > Klepsidro.'],
         ],
         [
             'en' => ['title' => 'Countdown analytics', 'desc' => 'Track aggregate views and add-to-cart counts per product on WooCommerce > Klepsidro Analytics.'],
-            'pl' => ['title' => 'Analityka odliczania', 'desc' => 'Zliczaj wyświetlenia i dodania do koszyka per produkt na WooCommerce > Klepsidro Analytics.'],
+            'pl' => ['title' => 'Analityka odliczania', 'desc' => 'Zliczaj wyświetlenia i dodania do koszyka dla każdego produktu w WooCommerce > Klepsidro Analytics.'],
         ],
         [
             'en' => ['title' => 'Extends free Klepsidro', 'desc' => 'Requires the active free Klepsidro plugin; delivered through Freemius with licensing and automatic updates.'],
-            'pl' => ['title' => 'Rozszerza darmowy Klepsidro', 'desc' => 'Wymaga aktywnej darmowej wtyczki Klepsidro; dostarczany przez Freemius z licencją i automatycznymi aktualizacjami.'],
+            'pl' => ['title' => 'Rozszerza darmowy Klepsidro', 'desc' => 'Wymaga aktywnej darmowej wtyczki Klepsidro; licencja i automatyczne aktualizacje przez Freemius.'],
         ],
     ],
 ];

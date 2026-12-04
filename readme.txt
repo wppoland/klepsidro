@@ -121,6 +121,12 @@ Klepsidro does not connect to any external services. It resolves the countdown e
 
 Klepsidro is fully translatable and ships the `klepsidro.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Klepsidro stores its settings in your WordPress database; it holds no visitor data, sets no cookies and sends nothing off-site.
+
+Full details: [plogins.com/klepsidro/privacy/](https://plogins.com/klepsidro/privacy/)
+
 == Changelog ==
 
 = 1.1.10 =

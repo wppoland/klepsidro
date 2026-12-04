@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Ticker - Sales Countdown Timer for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/klepsidro\n"
-"POT-Creation-Date: 2026-10-05T11:15:20+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:50:25+00:00\n"
 "PO-Revision-Date: 2026-06-15 12:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Polish <pl@li.org>\n"
@@ -12,7 +12,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 "
+"|| n%100>14) ? 1 : 2);\n"
 "X-Domain: klepsidro\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
@@ -32,8 +33,8 @@ msgid ""
 "Show a live sale countdown timer on WooCommerce product pages to create "
 "urgency and turn browsers into buyers."
 msgstr ""
-"Wyświetlaj na żywo zegar odliczający do końca promocji na stronach produktów"
-" WooCommerce, aby budować poczucie pilności i zmieniać oglądających w "
+"Wyświetlaj na żywo zegar odliczający do końca promocji na stronach produktów "
+"WooCommerce, aby budować poczucie pilności i zmieniać oglądających w "
 "kupujących."
 
 #. Author of the plugin
@@ -51,8 +52,7 @@ msgid ""
 "Klepsidro - Countdown Timer for WooCommerce requires WooCommerce to be "
 "active."
 msgstr ""
-"Klepsidro - Licznik odliczający dla WooCommerce wymaga aktywnego "
-"WooCommerce."
+"Klepsidro - Licznik odliczający dla WooCommerce wymaga aktywnego WooCommerce."
 
 #: src/Admin/ProUpsell.php:85
 msgid "Coming soon"
@@ -155,8 +155,8 @@ msgstr "Buduj poczucie pilności dzięki odliczaniu na żywo"
 #: src/Admin/Settings.php:156
 msgid ""
 "Show a ticking countdown to the end of a sale on your product pages. The "
-"timer is calculated on the server and counted down in the browser, no layout"
-" shift, no jQuery."
+"timer is calculated on the server and counted down in the browser, no layout "
+"shift, no jQuery."
 msgstr ""
 "Wyświetlaj tykający zegar odliczający do końca promocji na stronach "
 "produktów. Zegar jest obliczany na serwerze i odliczany w przeglądarce, bez "
@@ -261,8 +261,8 @@ msgstr ""
 
 #: src/Admin/Settings.php:315
 msgid ""
-"How the remaining time is displayed. Compact drops seconds for a calmer look"
-" on multi-day campaigns."
+"How the remaining time is displayed. Compact drops seconds for a calmer look "
+"on multi-day campaigns."
 msgstr ""
 "Sposób wyświetlania pozostałego czasu. Compact traci sekundy, zapewniając "
 "spokojniejszy wygląd w kampaniach wielodniowych."
@@ -281,50 +281,56 @@ msgstr "Ta promocja się zakończyła."
 
 #: src/Admin/Settings.php:360
 msgid ""
-"Shown in place of the clock once the countdown reaches zero. Leave blank for"
-" the default message."
+"Shown in place of the clock once the countdown reaches zero. Leave blank for "
+"the default message."
 msgstr ""
 "Wyświetlane zamiast zegara, gdy odliczanie osiągnie zero. Pozostaw puste, "
 "aby użyć domyślnego komunikatu."
 
 #: src/Admin/Settings.php:377
 msgid ""
-"A live sale countdown for your product pages. The defaults below work out of"
-" the box, adjust only what you need."
+"A live sale countdown for your product pages. The defaults below work out of "
+"the box, adjust only what you need."
 msgstr ""
 "Odliczanie sprzedaży na żywo na stronach produktów. Poniższe ustawienia "
 "domyślne działają od razu po wyjęciu z pudełka, dostosuj tylko to, czego "
 "potrzebujesz."
 
-#: templates/single-product/countdown.php:40
-msgid "Sale countdown"
-msgstr "Odliczanie do końca promocji"
+#: templates/single-product/countdown.php:34
+msgid "Sale ends in"
+msgstr "Promocja kończy się za"
 
 #. translators: %s is the remaining sale time, e.g. "2 hrs 5 min".
-#: templates/single-product/countdown.php:74
+#: templates/single-product/countdown.php:36
 #, php-format
 msgid "Sale ends in %s"
 msgstr "Wyprzedaż kończy się za %s"
 
-#: templates/single-product/countdown.php:78
-msgid "Sale ends in"
-msgstr "Promocja kończy się za"
+#: templates/single-product/countdown.php:37
+msgid "Sale countdown"
+msgstr "Odliczanie do końca promocji"
 
-#: templates/single-product/countdown.php:82
+#: templates/single-product/countdown.php:93
 msgid "days"
 msgstr "dni"
 
-#: templates/single-product/countdown.php:87
+#: templates/single-product/countdown.php:98
 msgid "hrs"
 msgstr "godz."
 
-#: templates/single-product/countdown.php:92
+#: templates/single-product/countdown.php:103
 msgid "min"
 msgstr "min"
 
-#: templates/single-product/countdown.php:97
+#: templates/single-product/countdown.php:108
 msgid "sec"
 msgstr "sek."
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:493
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid "Wkrótce"
 #~ msgstr "Wkrótce"
@@ -348,8 +354,8 @@ msgstr "sek."
 #~ "Ticker - Sales Countdown Timer for WooCommerce requires WooCommerce to be "
 #~ "active."
 #~ msgstr ""
-#~ "Ticker - Zegar odliczający do końca promocji dla WooCommerce wymaga aktywnej"
-#~ " wtyczki WooCommerce."
+#~ "Ticker - Zegar odliczający do końca promocji dla WooCommerce wymaga "
+#~ "aktywnej wtyczki WooCommerce."
 
 #, php-format
 #~ msgid "od %d zł/rok"
@@ -365,8 +371,8 @@ msgstr "sek."
 #~ msgstr "Zegar odliczający do końca promocji"
 
 #~ msgid ""
-#~ "How the remaining time is displayed. Compact hides seconds for a calmer look"
-#~ " on long campaigns."
+#~ "How the remaining time is displayed. Compact hides seconds for a calmer "
+#~ "look on long campaigns."
 #~ msgstr ""
-#~ "Sposób wyświetlania pozostałego czasu. Tryb kompaktowy ukrywa sekundy, dla "
-#~ "spokojniejszego wyglądu przy długich kampaniach."
+#~ "Sposób wyświetlania pozostałego czasu. Tryb kompaktowy ukrywa sekundy, "
+#~ "dla spokojniejszego wyglądu przy długich kampaniach."

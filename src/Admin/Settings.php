@@ -51,6 +51,7 @@ final class Settings implements HasHooks {
 		add_action( 'admin_menu', array( $this, 'add_menu_page' ) );
 		add_filter( 'plugin_action_links_' . plugin_basename( \Ticker\PLUGIN_FILE ), array( $this, 'action_links' ) );
 		add_action( 'admin_init', array( $this, 'register_settings' ) );
+		add_action( 'admin_init', array( $this, 'add_privacy_policy_content' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_admin_assets' ) );
 		$this->pro_upsell()->registerHooks();
 	}
@@ -473,5 +474,27 @@ final class Settings implements HasHooks {
 		);
 
 		return apply_filters( 'ticker_settings_sanitize', $sanitized, $raw );
+	}
+
+	/**
+	 * Add a pointer to the plugin's privacy notice to the Privacy Policy guide.
+	 */
+	public function add_privacy_policy_content(): void {
+		if ( ! function_exists( 'wp_add_privacy_policy_content' ) ) {
+			return;
+		}
+
+		wp_add_privacy_policy_content(
+			'Klepsidro - Countdown Timer for WooCommerce',
+			wp_kses_post(
+				wpautop(
+					sprintf(
+						/* translators: %s: link to the privacy notice */
+						__( 'What this plugin stores and sends is described at %s.', 'klepsidro' ),
+						'<a href="https://plogins.com/klepsidro/privacy/">plogins.com/klepsidro/privacy/</a>'
+					)
+				)
+			)
+		);
 	}
 }

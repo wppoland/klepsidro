@@ -36,6 +36,8 @@ Source code and issue tracker live on GitHub: [github.com/wppoland/klepsidro](ht
 
 * [Rezervo - Pre-Orders for WooCommerce](https://plogins.com/rezervo/) - on a pre-order with a future release date, the countdown runs to the release day and reads "Releases in" instead of "Sale ends in" (Rezervo 1.1.5 or later).
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Klepsidro Pro ==
 
 Klepsidro Pro is a separate paid plugin that extends Klepsidro.
